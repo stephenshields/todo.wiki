@@ -1,1 +1,1 @@
-1. [Introduction](https://github.com/stephenshields/todo/wiki/introduction)
+[1. Introduction](https://github.com/stephenshields/todo/wiki/introduction)
