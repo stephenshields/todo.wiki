@@ -6,3 +6,4 @@ It allows users to:
 * mark individual todos as active or complete
 * mark all todos as active or complete
 * clear all completed todos
+![todo app](https://github.com/stephenshields/todo/blob/master/docImages/Screenshot%202020-08-25%20at%2015.49.43.png)
