@@ -1,0 +1,1 @@
+**Jasmine** was used for testing the code.
