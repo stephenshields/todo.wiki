@@ -2,4 +2,4 @@
 **System** - **MacOS Catalina** (_Version 10.15.5_).<br><br>
 This audit was preformed Using the Chrome Developer Tools.
 
-![network audit](https://github.com/stephenshields/todo/blob/master/docImages/c-network-audit.png)
+![network audit](https://github.com/stephenshields/todo/blob/master/docImages/network-audit.png)
