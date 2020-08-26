@@ -15,3 +15,5 @@ Tests can be created and modified through the **ControllerSpec.js** file located
 * should remove an entry from the model
 
 ### SpecRunner.html (Running in Chrome)
+
+![test spec](https://github.com/stephenshields/todo/blob/master/docImages/Screenshot%202020-08-26%20at%2015.02.04.png)
