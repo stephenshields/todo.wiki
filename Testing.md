@@ -3,6 +3,9 @@
 To run the tests open the **SpecRunner.html** file in your browser.<br>
 Tests can be created and modified through the **ControllerSpec.js** file located in the same directory.
 
+### SpecRunner.html (Running in Chrome)
+
+![test spec](https://github.com/stephenshields/todo/blob/master/docImages/Screenshot%202020-08-26%20at%2015.02.04.png)
 ### New Tests Added:
 * should show entries on start-up
 * should show active entries
@@ -13,7 +16,3 @@ Tests can be created and modified through the **ControllerSpec.js** file located
 * should update the view
 * should add a new todo to the model
 * should remove an entry from the model
-
-### SpecRunner.html (Running in Chrome)
-
-![test spec](https://github.com/stephenshields/todo/blob/master/docImages/Screenshot%202020-08-26%20at%2015.02.04.png)
