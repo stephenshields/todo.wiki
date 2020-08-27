@@ -37,3 +37,21 @@ _Cumulative Layout Shift measures the movement of visible elements within the vi
 ***
 
 ## Audit Analysis
+
+### Prefromance Recommendations:
+* All scripts for google ads should be removed from the header as they're slowing the rest of the site from loading. If not removed completely, they should be moved to the footer to allow the rest of the site to load first. This will increase the time to '**First contentful paint**' as well as '**Time to interactive**'.
+* The Facebook and Twitter buttons should be removed completely as their impact on the application outweighs the benefits. Alternativly, the script should be moved to the footer.
+* Serve static assets with an efficient cache policy. This will ensure faster loading for return users.
+* The application includes front-end JavaScript libraries with known security vulnerabilities 
+
+### Accessibility Recommendations:
+* The text on the right side blends into the background which may be difficult for some users to read. More contrast needed.
+* **Title** tags needed for the `<iframe>` elements so that it may be read by 'text to speech' and 'screen reader' programs.
+* Similarly, **alt** tags should be added to ant `<img>` elements so that they can be read.
+* To make the application usable for those who use 'screen readers' **label** tags should be added to all `<input>` elements.
+* A **Lang** attribute should be added to the `<html>` element. If a page doesn't specify a lang attribute, a screen reader assumes that the page is in the default language that the user chose when setting up the screen reader. 
+
+### SEO(_Search Engine Optimisation_) Recommendations:
+* SSL certificate should be added. An SSL cert will help with indexing on search engines as well as enhanced security.
+* A `<meta name="viewport">` tag should be added to optimize the application for mobile screens.
+* Displaying images with inappropriate size. Image natural dimensions should be proportional to the display size and the pixel ratio to maximize image clarity. 
