@@ -4,3 +4,4 @@
 [3. Bug Fixes](https://github.com/stephenshields/todo/wiki/bug-fixes)<br>
 [4. Testing](https://github.com/stephenshields/todo/wiki/testing)<br>
 [5. Competitor Audit](https://github.com/stephenshields/todo/wiki/Competitor-Application-Audit)<br>
+[6. Our App Audit](https://github.com/stephenshields/todo/wiki/Our-Application-Audit)<br>
