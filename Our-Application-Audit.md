@@ -6,6 +6,23 @@ All audits were preformed on chrome using <br><br>
 ## Audit Results
 
 <br><br>
+![network audit](https://github.com/stephenshields/todo/blob/master/docImages/network-audit.png)
+<br>
+_Network Preformance_
+<br><br>
+![memory audit](https://github.com/stephenshields/todo/blob/master/docImages/memory-audit.png)
+<br>
+_Memory Usage_
+<br><br>
+![performance overview](https://github.com/stephenshields/todo/blob/master/docImages/preformance-audit-overview.png)
+<br>
+_Preformance Overview_
+<br><br>
+![performance overview](https://github.com/stephenshields/todo/blob/master/docImages/preformance-audit.png)
+<br>
+_Preformance_
+
+<br><br>
 **First Contentful Paint** -
 _First Contentful Paint marks the time at which the first text or image is painted._<br><br>
 **Time to Interactive** -
