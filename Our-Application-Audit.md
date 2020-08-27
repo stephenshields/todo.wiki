@@ -4,3 +4,19 @@ This audit was preformed Using the Chrome Developer Tools.<br>
 All audits were preformed on chrome using <br><br>
 ### Our live App - https://todo.stephenshields.ie/ 
 ## Audit Results
+
+<br><br>
+**First Contentful Paint** -
+_First Contentful Paint marks the time at which the first text or image is painted._<br><br>
+**Time to Interactive** -
+_Time to interactive is the amount of time it takes for the page to become fully interactive._<br><br>
+**Speed Index** -
+_Speed Index shows how quickly the contents of a page are visibly populated._<br><br>
+**Total Blocking Time** -
+_Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds._<br><br>
+**Largest Contentful Paint** -
+_Largest Contentful Paint marks the time at which the largest text or image is painted._<br><br>
+**Cumulative Layout Shift** - 
+_Cumulative Layout Shift measures the movement of visible elements within the viewport._<br><br>
+
+***
