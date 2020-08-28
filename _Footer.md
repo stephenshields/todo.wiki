@@ -4,6 +4,6 @@
 [Testing](https://github.com/stephenshields/todo/wiki/testing) | 
 [Competitor Audit](https://github.com/stephenshields/todo/wiki/Competitor-Application-Audit) | 
 [Our App Audit](https://github.com/stephenshields/todo/wiki/Our-Application-Audit) | 
-[App Comparison](https://github.com/stephenshields/todo/wiki/App-comparison) | 
+[App Comparison](https://github.com/stephenshields/todo/wiki/App-comparison) 
 
 
