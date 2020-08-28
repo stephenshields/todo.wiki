@@ -5,3 +5,4 @@
 [4. Testing](https://github.com/stephenshields/todo/wiki/testing)<br>
 [5. Competitor Audit](https://github.com/stephenshields/todo/wiki/Competitor-Application-Audit)<br>
 [6. Our App Audit](https://github.com/stephenshields/todo/wiki/Our-Application-Audit)<br>
+[7. App Comparison](https://github.com/stephenshields/todo/wiki/App-comparison)<br>
