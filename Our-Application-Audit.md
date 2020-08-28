@@ -6,7 +6,7 @@ All audits were preformed on chrome using <br><br>
 ## Audit Results
 
 <br><br>
-![network audit](https://github.com/stephenshields/todo/blob/master/docImages/network-audit.png)
+![network audit](https://github.com/stephenshields/todo/blob/master/docImages/my-audit.png)
 <br>
 _Network Preformance_
 <br><br>
