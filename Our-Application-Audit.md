@@ -40,3 +40,4 @@ _Cumulative Layout Shift measures the movement of visible elements within the vi
 
 ## Recommendations:
 *Labels should be added to elements and `<inputs>` to make it accessible for screen readers.
+*SSL certificate should be added. An SSL cert will help with indexing on search engines as well as enhanced security.
