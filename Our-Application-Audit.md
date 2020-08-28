@@ -37,3 +37,6 @@ _Largest Contentful Paint marks the time at which the largest text or image is p
 _Cumulative Layout Shift measures the movement of visible elements within the viewport._<br><br>
 
 ***
+
+## Recommendations:
+*Labels should be added to elements and `<inputs>` to make it accessible for screen readers.
